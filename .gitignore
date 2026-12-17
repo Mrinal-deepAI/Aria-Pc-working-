@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+*-firebase-adminsdk-*.json
+*.zip
+.vscode/
+.zcode/
+
+.vite/
+.venv/
+**/__pycache__/
+*.pyc
+Aria Backend/Aria/data/
+Aria Backend/Aria/.git/
